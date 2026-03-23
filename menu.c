@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include "menu.h"
 
 int opcoes(int *opcao) {
     printf("O que deseja fazer?\n");
@@ -14,6 +15,13 @@ void printbaseinicial(void) {
     printf("1. Decimal\n");
     printf("2. Binário\n");
     printf("3. Hexadecimal\n");
-    printf("0. Sair\n");
+    printf("Digite o número correspondente: ");
+}
+
+void printbasefinal(void) {
+    printf("Qual é a base final do número?\n");
+    printf("1. Decimal\n");
+    printf("2. Binário\n");
+    printf("3. Hexadecimal\n");
     printf("Digite o número correspondente: ");
 }

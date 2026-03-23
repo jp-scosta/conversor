@@ -5,9 +5,8 @@
 #define BINARIO 2
 #define HEXADECIMAL 3
 
-void converternum(char *bufferpreconversao, char *bufferposconversao, int baseinicial);
+void converternum(char *buffernumeroentrada, char *buffernumdecimal, char *buffernumbasefinal, int baseinicial, int basefinal);
 int converterparadecimal(char *numeroconversao, int baseinicial);
-int binarioparadecimal(char *numeroconversao);
-int hexparadecimal(char *numeroconversao);
+void converterparabasefinal(int numeroemdecimal, int basefinal, char *bufferbasefinal);
 
 #endif
